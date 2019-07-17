@@ -26,4 +26,4 @@ To really scale, there needs to be an incentive to support creators beyond being
 What creators really need is likely to be more than tipping-like incomes (unless literally thousands of people tip $1/month). Here are some ideas for that which could be integrated.
 
  - Something DAICO-like (see [Vitalik's post](https://ethresear.ch/t/explanation-of-daicos/465) or [this article](https://cointelegraph.com/explained/what-is-a-daico-explained))
- - Quadratic funding á la Snowdrift, addresses 'tragedy of the commons' of Patreon-like support model
+ - Matching á la [Snowdrift](https://snowdrift.coop/), addresses 'tragedy of the commons' of a Patreon-like support model
