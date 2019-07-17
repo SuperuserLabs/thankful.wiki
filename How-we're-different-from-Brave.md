@@ -1,0 +1,4 @@
+ - Use whatever browser you'd like
+ - No special token
+ - No ads
+ - Our plans going forward are very different (See the growth plan) 
