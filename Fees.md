@@ -7,3 +7,7 @@ You can see current transaction fees on [ETH Gas Station](https://ethgasstation.
 ### Optional Thankful support fee
 
 By default, 10% of the total amount will be allocated to the Thankful Team so we can continue development. This can be set to less, or even zero, if you'd like. It's completely optional.
+
+### Further decreasing fees
+
+We're looking into lowering fees even further by batching transfers into a single transaction. This would decrease gas used, and therefore fees, by ~35% if sending 8 transfers.
