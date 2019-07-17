@@ -12,10 +12,16 @@ This helps onboarding creators and helps with crypto adoption.
 
 ### Step 3: Incentives & creating income for creators
 
-Incentives to support:
+#### Incentives to support
+
+To really scale, there needs to be an incentive to support creators beyond being an altruistic person who cares about content creators. Here are some ideas for that.
+
  - Thankful tokens ("tokens of gratitude") acting either as shares or just collectibles (could be redeemable).
  - Leaderboards for which supporters/wallets support the most, and which creators get the most support.
 
-Creating significant income for creators:
+#### Creating significant income for creators
+
+What creators really need is likely to be more than tipping-like incomes (unless literally thousands of people tip $1/month). Here are some ideas for that which could be integrated.
+
  - Something DAICO-like (see [Vitalik's post](https://ethresear.ch/t/explanation-of-daicos/465) or [this article](https://cointelegraph.com/explained/what-is-a-daico-explained))
  - Quadratic funding á la Snowdrift, addresses 'tragedy of the commons' of Patreon-like support model
