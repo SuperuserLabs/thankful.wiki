@@ -14,10 +14,12 @@ This helps onboarding creators and helps with crypto adoption.
 
 #### Incentives to support
 
-To really scale, there needs to be an incentive to support creators beyond being an altruistic person who cares about content creators. Here are some ideas for that.
+To really scale, there needs to be an incentive to support creators beyond being an altruistic person who cares about content creators. On platforms like Patreon this comes in the form of reward tiers, sometimes offering non-free content to patrons. What other things could we build that help
 
- - Thankful tokens ("tokens of gratitude") acting either as shares or just collectibles (could be redeemable).
- - Leaderboards for which supporters/wallets support the most, and which creators get the most support.
+ - Thankful tokens ("tokens of gratitude") acting as shares or collectibles.
+   - Could be redeemable for rewards.
+   - Could give the owner the right to vote in polls by the creator.
+ - Leaderboards for which supporters/wallets support the most, and which creators get the most support. Useful information for us as developers and offers (limited) signaling value to supporters and creators.
 
 #### Creating significant income for creators
 
