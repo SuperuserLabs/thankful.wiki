@@ -1,16 +1,16 @@
 This briefly outlines our growth plan, it's by no means finished.
 
-### Step 1: Early adopters (We are here) 
+### Stage 1: Early adopters (We are here) 
 
-Creators need to already have a crypto address. Addresses are loaded from the spreadsheet registry or supporters need to fill it in themselves. 
+Creators need to already have an Ethereum address. Addresses are loaded from the spreadsheet registry or supporters need to fill it in themselves. 
 
-### Step 2: Donating to creators without addresses (yet)
+### Stage 2: Donating to creators without addresses (yet)
 
 Contacting creators asking for their address when a supporter has deposited money to the ESCROW contract. 
 
 This helps onboarding creators and helps with crypto adoption.
 
-### Step 3: Incentives & creating income for creators
+### Stage 3: Incentives & creating income for creators
 
 #### Incentives to support
 
