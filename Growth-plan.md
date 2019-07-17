@@ -15,5 +15,5 @@ Incentives to support:
  - Leaderboards for which supporters/wallets support the most, and which creators get the most support.
 
 Creating significant income for creators:
- - Quadratic funding á la Snowdrift, fixes 
+ - Quadratic funding á la Snowdrift, addresses 'tragedy of the commons' of Patreon-like support model
  - Something DAICO-like (see [Vitalik's post](https://ethresear.ch/t/explanation-of-daicos/465) or [this article](https://cointelegraph.com/explained/what-is-a-daico-explained))
