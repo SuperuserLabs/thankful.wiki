@@ -1,4 +1,9 @@
-These are things we haven't built yet, but are figuring out.
+These are things we haven't built yet, but are planning on building!
+
+### Incentives
+
+- Enable creators to give back to their supporters.
+- Reward supporters with ["tokens of gratitude"](./Tokens-of-gratitude).
 
 ### Making it easier to use
 
@@ -6,11 +11,6 @@ These are things we haven't built yet, but are figuring out.
 - Donate to creators without a known cryptocurrency address.
   - This helps greatly with virality and cryptocurrency adoption, see [issue #164](https://github.com/SuperuserLabs/thankful/issues/164).
   - See our [smart contracts](https://github.com/SuperuserLabs/thankful-contracts) for more info.
-
-### Incentives
-
-- Enable creators to give back to their supporters.
-- Reward supporters with ["tokens of gratitude"](./Tokens-of-gratitude).
 
 ### Supporting more content
 
