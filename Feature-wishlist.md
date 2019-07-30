@@ -11,6 +11,7 @@ These are things we haven't built yet, but are planning on building!
 - Donate to creators without a known cryptocurrency address.
   - This helps greatly with virality and cryptocurrency adoption, see [issue #164](https://github.com/SuperuserLabs/thankful/issues/164).
   - See our [smart contracts](https://github.com/SuperuserLabs/thankful-contracts) for more info.
+- Include acquiring crypto in the onboarding process for new users of crypto.
 
 ### Supporting more content
 
