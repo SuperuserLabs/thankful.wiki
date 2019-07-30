@@ -1,4 +1,4 @@
-This briefly outlines our growth plan, it's by no means finished.
+**NOTE:** This briefly outlines our growth plan, it's very much a work in progress.
 
 ### Stage 1: Early adopters (We are here) 
 
@@ -8,13 +8,13 @@ Creators need to already have an Ethereum address. Addresses are loaded from the
 
 Contacting creators asking for their address when a supporter has deposited money to the ESCROW contract. 
 
-This helps onboarding creators and helps with crypto adoption.
+This helps onboarding creators and therefore also helps with crypto adoption.
 
 ### Stage 3: Incentives & creating income for creators
 
 #### Incentives to support
 
-To really scale, there needs to be an incentive to support creators beyond being an altruistic person who cares about content creators. On platforms like Patreon this comes in the form of reward tiers, sometimes offering non-free content to patrons. What other things could we build that help
+To really scale, there needs to be an incentive to support creators beyond being an altruistic person who cares about content creators. On platforms like Patreon this comes in the form of reward tiers, sometimes offering non-free content to patrons. What other things could we build that help with this?
 
  - Thankful tokens ("tokens of gratitude") acting as shares or collectibles.
    - Could be redeemable for rewards.
