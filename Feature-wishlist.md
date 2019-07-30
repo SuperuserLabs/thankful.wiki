@@ -1,11 +1,18 @@
 These are things we haven't built yet, but are figuring out.
 
-- Let you donate to creators who you don't yet know the cryptocurrency address (or who might not even have a wallet).
+### Making it easier to use
+
+- Allow for supporting with ERC-20 tokens, especially stablecoins like Dai.
+- Donate to creators without a known cryptocurrency address.
   - This helps greatly with virality and cryptocurrency adoption, see [issue #164](https://github.com/SuperuserLabs/thankful/issues/164).
   - See our [smart contracts](https://github.com/SuperuserLabs/thankful-contracts) for more info.
-- Allow for donations with ERC-20 tokens, especially stablecoins like Dai.
-- Reward supporters with ["tokens of gratitude"](./Tokens-of-gratitude).
-- Keep track of the amount that creators have received.
+
+### Inventives
+
 - Enable creators to give back to their supporters.
-- Import data from [ActivityWatch](https://github.com/ActivityWatch/activitywatch).
-  - Lets users support creators of non-web apps/software, music, and more.
+- Reward supporters with ["tokens of gratitude"](./Tokens-of-gratitude).
+
+### Supporting more content
+
+ - Lets users support creators of more types of content on more platforms. See the page on [content to support in the future](./Content-to-support-in-the-future).
+ - Let users import data from [ActivityWatch](https://github.com/ActivityWatch/activitywatch).
