@@ -4,7 +4,7 @@ These are things we haven't built yet, but are figuring out.
   - This helps greatly with virality and cryptocurrency adoption, see [issue #164](https://github.com/SuperuserLabs/thankful/issues/164).
   - See our [smart contracts](https://github.com/SuperuserLabs/thankful-contracts) for more info.
 - Allow for donations with ERC-20 tokens, especially stablecoins like Dai.
-- Reward supporters with "tokens of gratitude" (proofs of support).
+- Reward supporters with ["tokens of gratitude"](./Tokens-of-gratitude).
 - Keep track of the amount that creators have received.
 - Enable creators to give back to their supporters.
 - Import data from [ActivityWatch](https://github.com/ActivityWatch/activitywatch).
