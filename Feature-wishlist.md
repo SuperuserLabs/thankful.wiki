@@ -7,7 +7,7 @@ These are things we haven't built yet, but are figuring out.
   - This helps greatly with virality and cryptocurrency adoption, see [issue #164](https://github.com/SuperuserLabs/thankful/issues/164).
   - See our [smart contracts](https://github.com/SuperuserLabs/thankful-contracts) for more info.
 
-### Inventives
+### Incentives
 
 - Enable creators to give back to their supporters.
 - Reward supporters with ["tokens of gratitude"](./Tokens-of-gratitude).
