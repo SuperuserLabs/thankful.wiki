@@ -10,6 +10,7 @@ We've kept an eye on all the alternatives in the space (there are a lot of great
 - [Brave](https://brave.com/)
 - [Bitbacker](https://bitbacker.io/)
 - [Donaid](https://donaid.io/)
+- [Fundabit](https://fundabit.co/)
 
 All these deserve our deepest thanks; they have all done something special and we've learned a lot from them.
 
