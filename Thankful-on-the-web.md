@@ -6,3 +6,5 @@ If you want to support us, leave positive reviews!
  - Mozilla Addons: https://addons.mozilla.org/en-US/firefox/addon/getthankful/
  - ProductHunt: https://www.producthunt.com/posts/thankful-2
  - AlternativeTo: https://alternativeto.net/software/thankful/
+- Twitter: https://mobile.twitter.com/getthankful
+- Facebook: https://facebook.com/GetThankfulApp/
