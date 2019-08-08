@@ -12,6 +12,7 @@ These are things we haven't built yet, but are planning on building!
   - This helps greatly with virality and cryptocurrency adoption, see [issue #164](https://github.com/SuperuserLabs/thankful/issues/164).
   - See our [smart contracts](https://github.com/SuperuserLabs/thankful-contracts) for more info.
 - Include acquiring crypto in the onboarding process for new users of crypto.
+- Implement recurring donations, see [this issue](https://github.com/SuperuserLabs/thankful/issues/230).
 
 ### Supporting more content
 
