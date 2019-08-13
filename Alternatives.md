@@ -5,7 +5,7 @@ We've kept an eye on all the alternatives in the space (there are a lot of great
 - Open Collective
 - Bountysource
 - Flattr
-- Gratipay
+- Gratipay (defunct)
 - Liberapay
 - [Brave](https://brave.com/)
 - [Bitbacker](https://bitbacker.io/)
